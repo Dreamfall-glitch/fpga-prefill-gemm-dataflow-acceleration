@@ -130,3 +130,5 @@ The results indicate that:
 - **Tiling significantly improves performance**: With TILE=32, throughput reaches 2.11 GOPS, improving by about 5.27× over the Baseline.
 - **Data reuse and parallelism work together**: With TILE=16, increasing UF from 1 to 2 improves GOPS by 24%, indicating that once tiling provides data reuse, moderate additional parallelism can further increase compute throughput.
 - **There is a performance–resource trade-off**: Overall, TILE=16 and UF=1 provide a favorable balance between performance and resource efficiency under the given constraints.
+
+This project is licensed under the MIT License.
