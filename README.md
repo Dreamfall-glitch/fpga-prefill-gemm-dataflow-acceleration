@@ -1,7 +1,7 @@
 
 # Tiled Dataflow Acceleration for Transformer Prefill GEMM on Resource-Constrained FPGAs (Vitis HLS / Zynq-7020)
 
-TThis repository presents an HLS-based implementation targeting **GEMM in the Transformer Prefill stage**, with a resource-constrained **Xilinx Zynq-7020 (xc7z020clg400-1)** as the target platform. To address the throughput bottleneck of large-scale general matrix multiplication (GEMM) during Prefill on edge FPGAs, this project builds a parameterizable design space of **tiling + loop unrolling**, and combines **ping-pong buffering** and an **adder-tree** style dataflow computation strategy to improve compute/memory-transfer overlap and DSP utilization efficiency. In essence, this work:  
+This repository presents an HLS-based implementation targeting **GEMM in the Transformer Prefill stage**, with a resource-constrained **Xilinx Zynq-7020 (xc7z020clg400-1)** as the target platform. To address the throughput bottleneck of large-scale general matrix multiplication (GEMM) during Prefill on edge FPGAs, this project builds a parameterizable design space of **tiling + loop unrolling**, and combines **ping-pong buffering** and an **adder-tree** style dataflow computation strategy to improve compute/memory-transfer overlap and DSP utilization efficiency. In essence, this work:  
 **constructs a dataflow GEMM architecture with compute–memory overlap via data reuse (A reuse) + memory-latency hiding (ping-pong) + compute parallelism (unroll).**
 
 > Note: The code in this repository is used for thesis experiments. Actual performance may vary with matrix size, constraints (clock, interface bandwidth), and synthesis strategy.
