@@ -1,0 +1,12 @@
+{
+  "name": "tile_codes",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "codes_config.cfg"
+    ],
+    "work_dir": "tile_codes"
+  },
+  "template": "empty_hls_component"
+}

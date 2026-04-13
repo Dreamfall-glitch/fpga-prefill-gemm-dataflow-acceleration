@@ -1,0 +1,858 @@
+--- !Passed
+Pass:            reflow-pragma-conflict-handle
+Name:            LoopPragmaConflictWarn
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 115, Column: 44 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'In '''
+  - LoopName:        VITIS_LOOP_115_15
+  - String:          ''', '
+  - String:          'Pragma conflict happens on '''
+  - String:          PIPELINE
+  - String:          ''' and '
+  - String:          '''FLATTEN'''
+  - String:          ' pragmas: '
+  - String:          Pipeline requires unrolling all sub loops
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 72, Column: 19 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_72_9
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 108, Column: 21 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_108_14
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 115, Column: 44 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_115_15
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 118, Column: 21 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_118_16
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 128, Column: 44 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Loop '''
+  - LoopName:        VITIS_LOOP_128_17
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_72_9
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:72:19'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '16'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_108_14
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:108:21'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_115_15
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:115:44'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '8'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_118_16
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:118:21'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_118_16
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:118:21'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_118_16
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:118:21'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_118_16
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:118:21'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_118_16
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:118:21'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_118_16
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:118:21'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_118_16
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:118:21'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_118_16
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:118:21'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        VITIS_LOOP_128_17
+  - String:          ''' ('
+  - LoopLoc:         'src/tile_pingpong.cpp:128:44'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          gemm_tile_pingpong
+  - String:          ''' completely with a factor of '
+  - Factor:          '1'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_gemm_tile_pingpong_ir
+Args:            
+  - Callee:          'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_gemm_tile_pingpong_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 25, Column: 9 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          A_buf
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 26, Column: 12 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          B_buf0
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 27, Column: 12 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          B_buf1
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+Function:        apatb_gemm_tile_pingpong_ir
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        maxi
+  - String:          ' variable '''
+  - Name:            C
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=none'
+  - String:          ' mode in '
+  - Bitwidth:        '32'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+Function:        apatb_gemm_tile_pingpong_ir
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        maxi
+  - String:          ' variable '''
+  - Name:            B
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=none'
+  - String:          ' mode in '
+  - Bitwidth:        '16'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+Function:        apatb_gemm_tile_pingpong_ir
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        maxi
+  - String:          ' variable '''
+  - Name:            A
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=none'
+  - String:          ' mode in '
+  - Bitwidth:        '16'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 60, Column: 34 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Sequential '
+  - Direction:       read
+  - String:          ' of length '
+  - Length:          '16'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        scevgepseq
+  - ArrayName:       B
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_60_6
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:60:34'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 63, Column: 15 }
+  - OrigDirection:   read
+  - OrigID:          for.inc36.load.21
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Sequential '
+  - Direction:       read
+  - String:          ' of length '
+  - Length:          '16'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        scevgep1seq
+  - ArrayName:       A
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_69_8
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:69:34'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.41
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.45
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.49
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.53
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.57
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.61
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.65
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.69
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.73
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.77
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.81
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.85
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.89
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.93
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.97
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          VITIS_LOOP_72_9.load.101
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 87, Column: 43 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Sequential '
+  - Direction:       read
+  - String:          ' of length '
+  - Length:          '16'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        scevgep2seq
+  - ArrayName:       B
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_87_11
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:87:43'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      load
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 90, Column: 15 }
+  - OrigDirection:   read
+  - OrigID:          for.inc100.load.37
+...
+--- !Passed
+Pass:            reflow-burst-inference
+Name:            BurstInferred
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 143, Column: 36 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Sequential '
+  - Direction:       write
+  - String:          ' of length '
+  - Length:          '16'
+  - String:          ' has been inferred'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        scevgep3seq
+  - ArrayName:       C
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_143_19
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:143:36'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      store
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 146, Column: 20 }
+  - OrigDirection:   write
+  - OrigID:          for.inc219.store.8
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            IncompatibleStride
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 60, Column: 34 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          Stride is incompatible
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 60, Column: 34 }
+  - OrigDirection:   read
+  - OrigID:          scevgepseq
+  - ArrayName:       B
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_58_5
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:58:30'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            IncompatibleStride
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          Stride is incompatible
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          scevgep1seq
+  - ArrayName:       A
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_69_8
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:69:34'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            IncompatibleStride
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 87, Column: 43 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          Stride is incompatible
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 87, Column: 43 }
+  - OrigDirection:   read
+  - OrigID:          scevgep2seq
+  - ArrayName:       B
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_85_10
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:85:39'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-inference
+Name:            IncompatibleStride
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 143, Column: 36 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          Stride is incompatible
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 143, Column: 36 }
+  - OrigDirection:   write
+  - OrigID:          scevgep3seq
+  - ArrayName:       C
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_141_18
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:141:32'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 143, Column: 36 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i32
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 143, Column: 36 }
+  - OrigDirection:   write
+  - OrigID:          scevgep3seq
+  - ArrayName:       C
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_143_19
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:143:36'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 87, Column: 43 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i16
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 87, Column: 43 }
+  - OrigDirection:   read
+  - OrigID:          scevgep2seq
+  - ArrayName:       B
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_87_11
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:87:43'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i16
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          scevgep1seq
+  - ArrayName:       A
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-burst-widen
+Name:            GreaterOrEqualThreshold
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 60, Column: 34 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Could not widen since type '
+  - Type:            i16
+  - String:          ' size is greater than or equal to the max_widen_bitwidth threshold of '
+  - Threshold:       '0'
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 60, Column: 34 }
+  - OrigDirection:   read
+  - OrigID:          scevgepseq
+  - ArrayName:       B
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_60_6
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:60:34'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-supported-subset
+Name:            MismatchPortAndBurstAccessWidth
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 60, Column: 34 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          Inferred burst reverted due to burst accesses data width is different from m_axi port width
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 60, Column: 34 }
+  - OrigDirection:   read
+  - OrigID:          scevgepseq
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      B
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-supported-subset
+Name:            MismatchPortAndBurstAccessWidth
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          Inferred burst reverted due to burst accesses data width is different from m_axi port width
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 74, Column: 37 }
+  - OrigDirection:   read
+  - OrigID:          scevgep1seq
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      A
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Missed
+Pass:            reflow-supported-subset
+Name:            MismatchPortAndBurstAccessWidth
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 87, Column: 43 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          Inferred burst reverted due to burst accesses data width is different from m_axi port width
+  - String:          ' _XLX_SEP_ '
+  - OrigAccess:      call
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 87, Column: 43 }
+  - OrigDirection:   read
+  - OrigID:          scevgep2seq
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      B
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredVerboseSummary
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 143, Column: 36 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       writes
+  - String:          ' of length '
+  - Length:          '16'
+  - String:          ' and bit width '
+  - Width:           '32'
+  - String:          ' has been inferred.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+  - String:          ' _XLX_SEP_ '
+  - AccessID:        seq
+  - ArrayName:       ''
+  - String:          ' '
+  - BundleName:      gmem
+  - String:          ' '
+  - LoopName:        VITIS_LOOP_143_19
+  - String:          ' '
+  - LoopLoc:         'src/tile_pingpong.cpp:143:36'
+  - String:          ' '
+  - Function:        'gemm_tile_pingpong(ap_int<16> (*) [64], ap_int<16> (*) [64], ap_int<32> (*) [64])'
+    DebugLoc:        { File: src/tile_pingpong.cpp, Line: 19, Column: 0 }
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-burst-summary
+Name:            BurstInferredSummary
+DebugLoc:        { File: src/tile_pingpong.cpp, Line: 143, Column: 36 }
+Function:        _Z18gemm_tile_pingpongPA64_6ap_intILi16EES2_PA64_S_ILi32EE
+Args:            
+  - String:          'Multiple burst '
+  - Direction:       writes
+  - String:          ' of length '
+  - Length:          '16'
+  - String:          ' and bit width '
+  - Width:           '32'
+  - String:          ' in loop '''
+  - LoopName:        VITIS_LOOP_143_19
+  - String:          '''('
+  - LoopLoc:         'src/tile_pingpong.cpp:143:36'
+  - String:          ')'
+  - String:          ' has been inferred on bundle '''
+  - BundleName:      gmem
+  - String:          '''.'
+  - String:          ' These burst requests might be further partitioned into multiple requests during RTL generation, based on max_read_burst_length or max_write_burst_length settings.'
+...

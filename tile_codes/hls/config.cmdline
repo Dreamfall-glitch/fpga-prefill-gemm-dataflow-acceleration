@@ -1,0 +1,3 @@
+relativeroot=E:/thesis/codes/tile_codes
+original_argv=-c --mode hls --config E:\thesis\codes\tile_codes\codes_config.cfg --work_dir tile_codes 
+

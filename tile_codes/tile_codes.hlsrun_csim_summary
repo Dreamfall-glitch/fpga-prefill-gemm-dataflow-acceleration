@@ -1,0 +1,158 @@
+<ENTRY>
+{
+ "thisFile": "E:/thesis\\codes\\tile_codes\\tile_codes\\tile_codes.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "04/13/26 14:57:04",
+ "timestampMillis": "1776063424555",
+ "buildStep": {
+  "cmdId": "3fb5cd37-6f45-46fa-8383-5a74750a328e",
+  "name": "vitis-run",
+  "logFile": "E:/thesis\\codes\\tile_codes\\tile_codes\\logs\\tile_codes.steps.log",
+  "commandLine": "C:/Xilinx/Vitis/2024.2/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config E:\\thesis\\codes\\tile_codes\\codes_config.cfg --work_dir tile_codes ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "E:\\thesis\\codes\\tile_codes\\codes_config.cfg",
+   "--work_dir",
+   "tile_codes"
+  ],
+  "iniFiles": [],
+  "cwd": "E:\\thesis\\codes\\tile_codes"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/13/26 14:57:04",
+ "timestampMillis": "1776063424555",
+ "status": {
+  "cmdId": "3fb5cd37-6f45-46fa-8383-5a74750a328e",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "04/13/26 14:57:10",
+ "timestampMillis": "1776063430148",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "gemm_tile_pingpong",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "E:/thesis\\codes\\tile_codes\\src\\baseline.cpp",
+     "E:/thesis\\codes\\tile_codes\\src\\tile_pingpong.cpp",
+     "E:/thesis\\codes\\tile_codes\\src\\tile_without_pingpong.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "04/13/26 14:57:10",
+ "timestampMillis": "1776063430149",
+ "buildStep": {
+  "cmdId": "ae786ef6-f0f8-4b44-a3e3-2ee5db1261a7",
+  "name": "",
+  "logFile": "E:/thesis\\codes\\tile_codes\\tile_codes\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "E:\\thesis\\codes\\tile_codes"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/13/26 14:57:10",
+ "timestampMillis": "1776063430150",
+ "status": {
+  "cmdId": "ae786ef6-f0f8-4b44-a3e3-2ee5db1261a7",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/13/26 14:57:17",
+ "timestampMillis": "1776063437173",
+ "status": {
+  "cmdId": "ae786ef6-f0f8-4b44-a3e3-2ee5db1261a7",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "04/13/26 14:57:17",
+ "timestampMillis": "1776063437957",
+ "status": {
+  "cmdId": "3fb5cd37-6f45-46fa-8383-5a74750a328e",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/13/26 14:57:17",
+ "timestampMillis": "1776063437958",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "04/13/26 14:57:17",
+ "timestampMillis": "1776063437958",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

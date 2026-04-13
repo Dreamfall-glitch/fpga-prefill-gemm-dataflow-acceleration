@@ -1,0 +1,228 @@
+
+
+================================================================
+== Vitis HLS Report for 'gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19'
+================================================================
+* Date:           Mon Apr 13 14:58:01 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        tile_codes
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  9.500 ns|     0.50 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |      265|      265|  2.650 us|  2.650 us|  257|  257|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +---------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |                                       |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |               Loop Name               |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +---------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- VITIS_LOOP_141_18_VITIS_LOOP_143_19  |      263|      263|         9|          1|          1|   256|       yes|
+        +---------------------------------------+---------+---------+----------+-----------+-----------+------+----------+
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|    257|    -|
+|FIFO             |        -|    -|       -|      -|    -|
+|Instance         |        -|    -|       -|      -|    -|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       0|     81|    -|
+|Register         |        -|    -|     206|     32|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |        0|    0|     206|    370|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        0|    0|      ~0|     ~0|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    N/A
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +---------------------------------------+----------+----+---+----+------------+------------+
+    |             Variable Name             | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +---------------------------------------+----------+----+---+----+------------+------------+
+    |add_ln141_1_fu_177_p2                  |         +|   0|  0|  14|           9|           1|
+    |add_ln141_fu_194_p2                    |         +|   0|  0|  13|           5|           1|
+    |add_ln143_fu_308_p2                    |         +|   0|  0|  13|           5|           1|
+    |add_ln146_fu_297_p2                    |         +|   0|  0|  15|           8|           8|
+    |empty_25_fu_260_p2                     |         +|   0|  0|  64|          64|          64|
+    |tmp18_fu_255_p2                        |         +|   0|  0|  64|          64|          64|
+    |ap_block_pp0_stage0_01001_grp1         |       and|   0|  0|   2|           1|           1|
+    |ap_block_state3_io_grp1                |       and|   0|  0|   2|           1|           1|
+    |ap_block_state9_pp0_stage0_iter8_grp1  |       and|   0|  0|   2|           1|           1|
+    |first_iter_4_fu_226_p2                 |      icmp|   0|  0|  13|           5|           1|
+    |icmp_ln141_fu_171_p2                   |      icmp|   0|  0|  13|           9|          10|
+    |icmp_ln143_1_fu_314_p2                 |      icmp|   0|  0|  14|           5|           6|
+    |icmp_ln143_fu_200_p2                   |      icmp|   0|  0|  14|           5|           6|
+    |ap_block_pp0_stage0_11001              |        or|   0|  0|   2|           1|           1|
+    |select_ln141_1_fu_214_p3               |    select|   0|  0|   5|           1|           5|
+    |select_ln141_fu_206_p3                 |    select|   0|  0|   5|           1|           1|
+    |ap_enable_pp0                          |       xor|   0|  0|   2|           1|           2|
+    +---------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                  |          |   0|  0| 257|         186|         174|
+    +---------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +----------------------------------------+----+-----------+-----+-----------+
+    |                  Name                  | LUT| Input Size| Bits| Total Bits|
+    +----------------------------------------+----+-----------+-----+-----------+
+    |ap_done_int                             |   9|          2|    1|          2|
+    |ap_enable_reg_pp0_iter1                 |   9|          2|    1|          2|
+    |ap_sig_allocacmp_indvar_flatten27_load  |   9|          2|    9|         18|
+    |gmem_blk_n_AW                           |   9|          2|    1|          2|
+    |gmem_blk_n_B                            |   9|          2|    1|          2|
+    |gmem_blk_n_W                            |   9|          2|    1|          2|
+    |i_fu_94                                 |   9|          2|    5|         10|
+    |indvar_flatten27_fu_98                  |   9|          2|    9|         18|
+    |j_fu_90                                 |   9|          2|    5|         10|
+    +----------------------------------------+----+-----------+-----+-----------+
+    |Total                                   |  81|         18|   33|         66|
+    +----------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +----------------------------------+----+----+-----+-----------+
+    |               Name               | FF | LUT| Bits| Const Bits|
+    +----------------------------------+----+----+-----+-----------+
+    |C_buf_load_reg_389                |  32|   0|   32|          0|
+    |ap_CS_fsm                         |   1|   0|    1|          0|
+    |ap_done_reg                       |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter1           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter2           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter3           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter4           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter5           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter6           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter7           |   1|   0|    1|          0|
+    |ap_enable_reg_pp0_iter8           |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter1_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter2_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter3_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter4_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter5_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter6_reg  |   1|   0|    1|          0|
+    |ap_loop_exit_ready_pp0_iter7_reg  |   1|   0|    1|          0|
+    |first_iter_4_reg_370              |   1|   0|    1|          0|
+    |gmem_addr_reg_374                 |  64|   0|   64|          0|
+    |i_fu_94                           |   5|   0|    5|          0|
+    |icmp_ln143_1_reg_385              |   1|   0|    1|          0|
+    |indvar_flatten27_fu_98            |   9|   0|    9|          0|
+    |j_fu_90                           |   5|   0|    5|          0|
+    |zext_ln141_cast_reg_361           |   8|   0|   64|         56|
+    |icmp_ln143_1_reg_385              |  64|  32|    1|          0|
+    +----------------------------------+----+----+-----+-----------+
+    |Total                             | 206|  32|  199|         56|
+    +----------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------+-----+-----+------------+-----------------------------------------------------------------+--------------+
+|       RTL Ports       | Dir | Bits|  Protocol  |                          Source Object                          |    C Type    |
++-----------------------+-----+-----+------------+-----------------------------------------------------------------+--------------+
+|ap_clk                 |   in|    1|  ap_ctrl_hs|  gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19|  return value|
+|ap_rst                 |   in|    1|  ap_ctrl_hs|  gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19|  return value|
+|ap_start               |   in|    1|  ap_ctrl_hs|  gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19|  return value|
+|ap_done                |  out|    1|  ap_ctrl_hs|  gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19|  return value|
+|ap_idle                |  out|    1|  ap_ctrl_hs|  gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19|  return value|
+|ap_ready               |  out|    1|  ap_ctrl_hs|  gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19|  return value|
+|m_axi_gmem_0_AWVALID   |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWREADY   |   in|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWADDR    |  out|   64|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWID      |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWLEN     |  out|   32|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWSIZE    |  out|    3|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWBURST   |  out|    2|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWLOCK    |  out|    2|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWCACHE   |  out|    4|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWPROT    |  out|    3|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWQOS     |  out|    4|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWREGION  |  out|    4|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_AWUSER    |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_WVALID    |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_WREADY    |   in|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_WDATA     |  out|   32|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_WSTRB     |  out|    4|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_WLAST     |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_WID       |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_WUSER     |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARVALID   |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARREADY   |   in|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARADDR    |  out|   64|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARID      |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARLEN     |  out|   32|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARSIZE    |  out|    3|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARBURST   |  out|    2|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARLOCK    |  out|    2|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARCACHE   |  out|    4|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARPROT    |  out|    3|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARQOS     |  out|    4|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARREGION  |  out|    4|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_ARUSER    |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_RVALID    |   in|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_RREADY    |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_RDATA     |   in|   32|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_RLAST     |   in|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_RID       |   in|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_RFIFONUM  |   in|    9|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_RUSER     |   in|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_RRESP     |   in|    2|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_BVALID    |   in|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_BREADY    |  out|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_BRESP     |   in|    2|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_BID       |   in|    1|       m_axi|                                                             gmem|       pointer|
+|m_axi_gmem_0_BUSER     |   in|    1|       m_axi|                                                             gmem|       pointer|
+|C_buf_address0         |  out|    8|   ap_memory|                                                            C_buf|         array|
+|C_buf_ce0              |  out|    1|   ap_memory|                                                            C_buf|         array|
+|C_buf_q0               |   in|   32|   ap_memory|                                                            C_buf|         array|
+|ii                     |   in|    6|     ap_none|                                                               ii|        scalar|
+|C                      |   in|   64|     ap_none|                                                                C|        scalar|
+|zext_ln141             |   in|    8|     ap_none|                                                       zext_ln141|        scalar|
++-----------------------+-----+-----+------------+-----------------------------------------------------------------+--------------+
+

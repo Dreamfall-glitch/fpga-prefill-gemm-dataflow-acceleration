@@ -1,0 +1,35 @@
+<pragmas>
+<pragma file="C:/Xilinx/Vitis/2024.2/common/technology/autopilot\etc/ap_common.h" line="515" pragmaType="inline" parentfunction="ssdm_int<32, true>::ssdm_int(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<32>::ap_int<32, true>(ap_int_base<32, true> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<32>::ap_int(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, true>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, true>::ap_int_base<16, true>(ap_int_base<16, true> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int<33>::ap_int<33, true>(ap_int_base<33, true> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<16, true>::RType<16, true>::mult operator*<16, true, 16, true>(ap_int_base<16, true> const&, ap_int_base<16, true> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, true>::RType<32, true>::plus operator+<32, true, 32, true>(ap_int_base<32, true> const&, ap_int_base<32, true> const&)" off="0" region="0" recursive="0"/>
+<pragma file="src/tile_pingpong.cpp" line="49" pragmaType="pipeline" parentfunction="gemm_tile_pingpong" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="src/tile_pingpong.cpp" line="62" pragmaType="pipeline" parentfunction="gemm_tile_pingpong" off="0" ii="1" rewind="0" style=""/>
+<pragma file="src/tile_pingpong.cpp" line="71" pragmaType="pipeline" parentfunction="gemm_tile_pingpong" off="0" ii="1" rewind="0" style=""/>
+<pragma file="src/tile_pingpong.cpp" line="145" pragmaType="pipeline" parentfunction="gemm_tile_pingpong" off="0" ii="-1" rewind="0" style=""/>
+<pragma file="src/tile_pingpong.cpp" line="89" pragmaType="pipeline" parentfunction="gemm_tile_pingpong" off="0" ii="1" rewind="0" style=""/>
+<pragma file="src/tile_pingpong.cpp" line="101" pragmaType="pipeline" parentfunction="gemm_tile_pingpong" off="0" ii="1" rewind="0" style=""/>
+<pragma file="src/tile_pingpong.cpp" line="110" pragmaType="unroll" parentfunction="gemm_tile_pingpong" factor="-1" skip_exit_check="0"/>
+<pragma file="src/tile_pingpong.cpp" line="117" pragmaType="loop_flatten" parentfunction="gemm_tile_pingpong" off="1"/>
+<pragma file="src/tile_pingpong.cpp" line="130" pragmaType="unroll" parentfunction="gemm_tile_pingpong" factor="-1" skip_exit_check="0"/>
+<pragma file="src/tile_pingpong.cpp" line="120" pragmaType="unroll" parentfunction="gemm_tile_pingpong" factor="-1" skip_exit_check="0"/>
+<pragma file="src/tile_pingpong.cpp" line="20" pragmaType="interface" parentfunction="gemm_tile_pingpong" mode="m_axi" port="A" bundle="gmem" offset="slave" name="" depth="-1" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="src/tile_pingpong.cpp" line="21" pragmaType="interface" parentfunction="gemm_tile_pingpong" mode="m_axi" port="B" bundle="gmem" offset="slave" name="" depth="-1" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="src/tile_pingpong.cpp" line="22" pragmaType="interface" parentfunction="gemm_tile_pingpong" mode="m_axi" port="C" bundle="gmem" offset="slave" name="" depth="-1" num_read_outstanding="-1" num_write_outstanding="-1" max_burst_read_length="-1" max_burst_write_length="-1" latency="-1" max_widen_bitwidth="-1" channel=""/>
+<pragma file="src/tile_pingpong.cpp" line="23" pragmaType="interface" parentfunction="gemm_tile_pingpong" mode="s_axilite" port="" bundle="control" offset="-1" name="" clock="" impl="" register="0"/>
+<pragma file="src/tile_pingpong.cpp" line="30" pragmaType="array_partition" parentfunction="gemm_tile_pingpong" dim="2" factor="0" mode="complete" dynamic="0" variable="A_buf"/>
+<pragma file="src/tile_pingpong.cpp" line="31" pragmaType="array_partition" parentfunction="gemm_tile_pingpong" dim="1" factor="0" mode="complete" dynamic="0" variable="B_buf0"/>
+<pragma file="src/tile_pingpong.cpp" line="32" pragmaType="array_partition" parentfunction="gemm_tile_pingpong" dim="1" factor="0" mode="complete" dynamic="0" variable="B_buf1"/>
+<pragma file="src/tile_pingpong.cpp" line="105" pragmaType="array_partition" parentfunction="gemm_tile_pingpong" dim="1" factor="0" mode="complete" dynamic="0" variable="sum0"/>
+<pragma file="src/tile_pingpong.cpp" line="106" pragmaType="array_partition" parentfunction="gemm_tile_pingpong" dim="1" factor="0" mode="complete" dynamic="0" variable="sum1"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<33, true>::ap_int_base<32, true>(ap_int_base<32, true> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<33, true>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="C:/Xilinx/Vitis/2024.2/common/technology/autopilot\etc/ap_common.h" line="515" pragmaType="inline" parentfunction="_ZN8ssdm_intILi33ELb1EEC2EDq33_i" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, true>& ap_int_base<32, true>::operator+=<33, true>(ap_int_base<33, true> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, true>& ap_int_base<32, true>::operator+=<32, true>(ap_int_base<32, true> const&)" off="0" region="0" recursive="0"/>
+</pragmas>

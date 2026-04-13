@@ -1,0 +1,410 @@
+
+
+================================================================
+== Synthesis Summary Report of 'gemm_tile_pingpong'
+================================================================
++ General Information: 
+    * Date:           Mon Apr 13 14:58:02 2026
+    * Version:        2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:        tile_codes
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynq
+    * Target device:  xc7z020-clg400-1
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +----------------------------------------------------------------------+------+------+---------+-----------+----------+---------+------+----------+--------+---------+-----------+------------+-----+
+    |                                Modules                               | Issue|      | Latency |  Latency  | Iteration|         | Trip |          |        |         |           |            |     |
+    |                                & Loops                               | Type | Slack| (cycles)|    (ns)   |  Latency | Interval| Count| Pipelined|  BRAM  |   DSP   |     FF    |     LUT    | URAM|
+    +----------------------------------------------------------------------+------+------+---------+-----------+----------+---------+------+----------+--------+---------+-----------+------------+-----+
+    |+ gemm_tile_pingpong                                                  |     -|  0.00|    60057|  6.006e+05|         -|    60058|     -|        no|  6 (2%)|  16 (7%)|  5335 (5%)|  9466 (17%)|    -|
+    | o VITIS_LOOP_41_1                                                    |     -|  9.50|    60056|  6.006e+05|     15014|        -|     4|        no|       -|        -|          -|           -|    -|
+    |  o VITIS_LOOP_43_2                                                   |     -|  9.50|    15012|  1.501e+05|      3753|        -|     4|        no|       -|        -|          -|           -|    -|
+    |   + gemm_tile_pingpong_Pipeline_VITIS_LOOP_45_3_VITIS_LOOP_47_4      |     -|  1.34|      258|  2.580e+03|         -|      258|     -|        no|       -|        -|   22 (~0%)|   148 (~0%)|    -|
+    |    o VITIS_LOOP_45_3_VITIS_LOOP_47_4                                 |     -|  9.50|      256|  2.560e+03|         2|        1|   256|       yes|       -|        -|          -|           -|    -|
+    |   + gemm_tile_pingpong_Pipeline_VITIS_LOOP_58_5_VITIS_LOOP_60_6      |     -|  0.00|      268|  2.680e+03|         -|      268|     -|        no|       -|        -|  342 (~0%)|   479 (~0%)|    -|
+    |    o VITIS_LOOP_58_5_VITIS_LOOP_60_6                                 |     -|  9.50|      266|  2.660e+03|        12|        1|   256|       yes|       -|        -|          -|           -|    -|
+    |   + gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19  |     -|  0.00|      265|  2.650e+03|         -|      265|     -|        no|       -|        -|  206 (~0%)|   372 (~0%)|    -|
+    |    o VITIS_LOOP_141_18_VITIS_LOOP_143_19                             |     -|  9.50|      263|  2.630e+03|         9|        1|   256|       yes|       -|        -|          -|           -|    -|
+    |   o VITIS_LOOP_67_7                                                  |     -|  9.50|     3216|  3.216e+04|       804|        -|     4|        no|       -|        -|          -|           -|    -|
+    |    + gemm_tile_pingpong_Pipeline_VITIS_LOOP_69_8                     |     -|  0.00|      267|  2.670e+03|         -|      267|     -|        no|       -|        -|  1693 (1%)|   3158 (5%)|    -|
+    |     o VITIS_LOOP_69_8                                                |    II|  9.50|      265|  2.650e+03|        26|       16|    16|       yes|       -|        -|          -|           -|    -|
+    |    + gemm_tile_pingpong_Pipeline_VITIS_LOOP_85_10_VITIS_LOOP_87_11   |     -|  0.00|      268|  2.680e+03|         -|      268|     -|        no|       -|        -|  342 (~0%)|   479 (~0%)|    -|
+    |     o VITIS_LOOP_85_10_VITIS_LOOP_87_11                              |     -|  9.50|      266|  2.660e+03|        12|        1|   256|       yes|       -|        -|          -|           -|    -|
+    |    + gemm_tile_pingpong_Pipeline_VITIS_LOOP_97_12_VITIS_LOOP_99_13   |     -|  0.48|      263|  2.630e+03|         -|      263|     -|        no|       -|  16 (7%)|  516 (~0%)|    773 (1%)|    -|
+    |     o VITIS_LOOP_97_12_VITIS_LOOP_99_13                              |     -|  9.50|      261|  2.610e+03|         7|        1|   256|       yes|       -|        -|          -|           -|    -|
+    +----------------------------------------------------------------------+------+------+---------+-----------+----------+---------+------+----------+--------+---------+-----------+------------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* M_AXI
++------------+------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+| Interface  | Read/Write | Data Width | Address Width | Latency | Offset | Register | Max Widen | Max Read     | Max Write    | Num Read    | Num Write   | Resource Estimate |
+|            |            | (SW->HW)   |               |         |        |          | Bitwidth  | Burst Length | Burst Length | Outstanding | Outstanding |                   |
++------------+------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+| m_axi_gmem | READ_WRITE | 16 -> 32   | 64            | 0       | slave  | 0        | 0         | 16           | 16           | 16          | 16          | BRAM=4            |
++------------+------------+------------+---------------+---------+--------+----------+-----------+--------------+--------------+-------------+-------------+-------------------+
+
+* S_AXILITE Interfaces
++-----------------+------------+---------------+--------+----------+
+| Interface       | Data Width | Address Width | Offset | Register |
++-----------------+------------+---------------+--------+----------+
+| s_axi_control   | 32         | 4             |        |          |
+| s_axi_control_r | 32         | 6             | 16     | 0        |
++-----------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++-----------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| Interface       | Register | Offset | Width | Access | Description                      | Bit Fields                                                           |
++-----------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| s_axi_control   | CTRL     | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_control   | GIER     | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                             |
+| s_axi_control   | IP_IER   | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_control   | IP_ISR   | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_control_r | A_1      | 0x10   | 32    | W      | Data signal of A                 |                                                                      |
+| s_axi_control_r | A_2      | 0x14   | 32    | W      | Data signal of A                 |                                                                      |
+| s_axi_control_r | B_1      | 0x1c   | 32    | W      | Data signal of B                 |                                                                      |
+| s_axi_control_r | B_2      | 0x20   | 32    | W      | Data signal of B                 |                                                                      |
+| s_axi_control_r | C_1      | 0x28   | 32    | W      | Data signal of C                 |                                                                      |
+| s_axi_control_r | C_2      | 0x2c   | 32    | W      | Data signal of C                 |                                                                      |
++-----------------+----------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+-------------+
+| Argument | Direction | Datatype    |
++----------+-----------+-------------+
+| A        | inout     | ap_int<16>* |
+| B        | inout     | ap_int<16>* |
+| C        | inout     | ap_int<32>* |
++----------+-----------+-------------+
+
+* SW-to-HW Mapping
++----------+-----------------+-----------+----------+-------------------------------+
+| Argument | HW Interface    | HW Type   | HW Usage | HW Info                       |
++----------+-----------------+-----------+----------+-------------------------------+
+| A        | m_axi_gmem      | interface |          | channel=0                     |
+| A        | s_axi_control_r | register  | offset   | name=A_1 offset=0x10 range=32 |
+| A        | s_axi_control_r | register  | offset   | name=A_2 offset=0x14 range=32 |
+| B        | m_axi_gmem      | interface |          | channel=0                     |
+| B        | s_axi_control_r | register  | offset   | name=B_1 offset=0x1c range=32 |
+| B        | s_axi_control_r | register  | offset   | name=B_2 offset=0x20 range=32 |
+| C        | m_axi_gmem      | interface |          | channel=0                     |
+| C        | s_axi_control_r | register  | offset   | name=C_1 offset=0x28 range=32 |
+| C        | s_axi_control_r | register  | offset   | name=C_2 offset=0x2c range=32 |
++----------+-----------------+-----------+----------+-------------------------------+
+
+
+================================================================
+== M_AXI Burst Information
+================================================================
+ Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings.
+
+* Inferred Burst Summary
++--------------+-----------+--------+-------+-------------------+------------------------------+
+| HW Interface | Direction | Length | Width | Loop              | Loop Location                |
++--------------+-----------+--------+-------+-------------------+------------------------------+
+| m_axi_gmem   | write     | 16     | 32    | VITIS_LOOP_143_19 | src/tile_pingpong.cpp:143:36 |
++--------------+-----------+--------+-------+-------------------+------------------------------+
+
+* All M_AXI Variable Accesses
++--------------+----------+------------------------------+-----------+--------------+--------+-------------------+------------------------------+------------+-------------------------------------------------------------------------------------------------------+
+| HW Interface | Variable | Access Location              | Direction | Burst Status | Length | Loop              | Loop Location                | Resolution | Problem                                                                                               |
++--------------+----------+------------------------------+-----------+--------------+--------+-------------------+------------------------------+------------+-------------------------------------------------------------------------------------------------------+
+| m_axi_gmem   | B        | src/tile_pingpong.cpp:63:15  | read      | Widen Fail   |        | VITIS_LOOP_60_6   | src/tile_pingpong.cpp:60:34  | 214-353    | Could not widen since type i16 size is greater than or equal to the max_widen_bitwidth threshold of 0 |
+| m_axi_gmem   | B        | src/tile_pingpong.cpp:63:15  | read      | Fail         |        | VITIS_LOOP_58_5   | src/tile_pingpong.cpp:58:30  | 214-230    | Stride is incompatible                                                                                |
+| m_axi_gmem   | B        | src/tile_pingpong.cpp:63:15  | read      | Inferred     | 16     | VITIS_LOOP_60_6   | src/tile_pingpong.cpp:60:34  |            |                                                                                                       |
+| m_axi_gmem   | A        | src/tile_pingpong.cpp:74:37  | read      | Widen Fail   |        |                   |                              | 214-353    | Could not widen since type i16 size is greater than or equal to the max_widen_bitwidth threshold of 0 |
+| m_axi_gmem   | A        | src/tile_pingpong.cpp:74:37  | read      | Fail         |        | VITIS_LOOP_69_8   | src/tile_pingpong.cpp:69:34  | 214-230    | Stride is incompatible                                                                                |
+| m_axi_gmem   | A        | src/tile_pingpong.cpp:74:37  | read      | Inferred     | 16     | VITIS_LOOP_69_8   | src/tile_pingpong.cpp:69:34  |            |                                                                                                       |
+| m_axi_gmem   | B        | src/tile_pingpong.cpp:90:15  | read      | Widen Fail   |        | VITIS_LOOP_87_11  | src/tile_pingpong.cpp:87:43  | 214-353    | Could not widen since type i16 size is greater than or equal to the max_widen_bitwidth threshold of 0 |
+| m_axi_gmem   | B        | src/tile_pingpong.cpp:90:15  | read      | Fail         |        | VITIS_LOOP_85_10  | src/tile_pingpong.cpp:85:39  | 214-230    | Stride is incompatible                                                                                |
+| m_axi_gmem   | B        | src/tile_pingpong.cpp:90:15  | read      | Inferred     | 16     | VITIS_LOOP_87_11  | src/tile_pingpong.cpp:87:43  |            |                                                                                                       |
+| m_axi_gmem   | C        | src/tile_pingpong.cpp:146:20 | write     | Widen Fail   |        | VITIS_LOOP_143_19 | src/tile_pingpong.cpp:143:36 | 214-353    | Could not widen since type i32 size is greater than or equal to the max_widen_bitwidth threshold of 0 |
+| m_axi_gmem   | C        | src/tile_pingpong.cpp:146:20 | write     | Fail         |        | VITIS_LOOP_141_18 | src/tile_pingpong.cpp:141:32 | 214-230    | Stride is incompatible                                                                                |
+| m_axi_gmem   | C        | src/tile_pingpong.cpp:146:20 | write     | Inferred     | 16     | VITIS_LOOP_143_19 | src/tile_pingpong.cpp:143:36 |            |                                                                                                       |
++--------------+----------+------------------------------+-----------+--------------+--------+-------------------+------------------------------+------------+-------------------------------------------------------------------------------------------------------+
+
+    * Resolution URL: docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=XXX-YYY.html (replace XXX-YYY with column value)
+
+================================================================
+== Bind Op Report
+================================================================
++--------------------------------------------------------------------+-----+--------+----------------+--------+-----------+---------+
+| Name                                                               | DSP | Pragma | Variable       | Op     | Impl      | Latency |
++--------------------------------------------------------------------+-----+--------+----------------+--------+-----------+---------+
+| + gemm_tile_pingpong                                               | 16  |        |                |        |           |         |
+|   xor_ln41_fu_526_p2                                               |     |        | xor_ln41       | xor    | auto      | 0       |
+|   add_ln58_fu_596_p2                                               |     |        | add_ln58       | add    | fabric    | 0       |
+|   add_ln82_fu_645_p2                                               |     |        | add_ln82       | add    | fabric    | 0       |
+|   pingpong_1_fu_663_p2                                             |     |        | pingpong_1     | xor    | auto      | 0       |
+|   add_ln43_fu_639_p2                                               |     |        | add_ln43       | add    | fabric    | 0       |
+|   add_ln41_fu_602_p2                                               |     |        | add_ln41       | add    | fabric    | 0       |
+|  + gemm_tile_pingpong_Pipeline_VITIS_LOOP_45_3_VITIS_LOOP_47_4     | 0   |        |                |        |           |         |
+|    icmp_ln45_fu_82_p2                                              |     |        | icmp_ln45      | seteq  | auto      | 0       |
+|    add_ln45_1_fu_88_p2                                             |     |        | add_ln45_1     | add    | fabric    | 0       |
+|    add_ln45_fu_105_p2                                              |     |        | add_ln45       | add    | fabric    | 0       |
+|    icmp_ln47_fu_111_p2                                             |     |        | icmp_ln47      | seteq  | auto      | 0       |
+|    select_ln45_fu_117_p3                                           |     |        | select_ln45    | select | auto_sel  | 0       |
+|    select_ln45_1_fu_125_p3                                         |     |        | select_ln45_1  | select | auto_sel  | 0       |
+|    add_ln50_fu_149_p2                                              |     |        | add_ln50       | add    | fabric    | 0       |
+|    add_ln47_fu_160_p2                                              |     |        | add_ln47       | add    | fabric    | 0       |
+|  + gemm_tile_pingpong_Pipeline_VITIS_LOOP_58_5_VITIS_LOOP_60_6     | 0   |        |                |        |           |         |
+|    icmp_ln58_fu_388_p2                                             |     |        | icmp_ln58      | seteq  | auto      | 0       |
+|    add_ln58_2_fu_394_p2                                            |     |        | add_ln58_2     | add    | fabric    | 0       |
+|    add_ln58_1_fu_411_p2                                            |     |        | add_ln58_1     | add    | fabric    | 0       |
+|    icmp_ln60_fu_417_p2                                             |     |        | icmp_ln60      | seteq  | auto      | 0       |
+|    select_ln58_fu_423_p3                                           |     |        | select_ln58    | select | auto_sel  | 0       |
+|    select_ln58_1_fu_431_p3                                         |     |        | select_ln58_1  | select | auto_sel  | 0       |
+|    lshr_ln63_fu_546_p2                                             |     |        | lshr_ln63      | lshr   | auto_pipe | 0       |
+|    add_ln60_fu_500_p2                                              |     |        | add_ln60       | add    | fabric    | 0       |
+|  + gemm_tile_pingpong_Pipeline_VITIS_LOOP_69_8                     | 0   |        |                |        |           |         |
+|    icmp_ln69_fu_594_p2                                             |     |        | icmp_ln69      | seteq  | auto      | 0       |
+|    add_ln69_2_fu_600_p2                                            |     |        | add_ln69_2     | add    | fabric    | 0       |
+|    lshr_ln74_fu_900_p2                                             |     |        | lshr_ln74      | lshr   | auto_pipe | 0       |
+|    add_ln74_fu_671_p2                                              |     |        | add_ln74       | add    | fabric    | 0       |
+|    lshr_ln74_1_fu_934_p2                                           |     |        | lshr_ln74_1    | lshr   | auto_pipe | 0       |
+|    add_ln74_1_fu_696_p2                                            |     |        | add_ln74_1     | add    | fabric    | 0       |
+|    lshr_ln74_2_fu_968_p2                                           |     |        | lshr_ln74_2    | lshr   | auto_pipe | 0       |
+|    add_ln74_2_fu_721_p2                                            |     |        | add_ln74_2     | add    | fabric    | 0       |
+|    lshr_ln74_3_fu_1002_p2                                          |     |        | lshr_ln74_3    | lshr   | auto_pipe | 0       |
+|    add_ln74_3_fu_746_p2                                            |     |        | add_ln74_3     | add    | fabric    | 0       |
+|    lshr_ln74_4_fu_1036_p2                                          |     |        | lshr_ln74_4    | lshr   | auto_pipe | 0       |
+|    add_ln74_4_fu_771_p2                                            |     |        | add_ln74_4     | add    | fabric    | 0       |
+|    lshr_ln74_5_fu_1095_p2                                          |     |        | lshr_ln74_5    | lshr   | auto_pipe | 0       |
+|    add_ln74_5_fu_796_p2                                            |     |        | add_ln74_5     | add    | fabric    | 0       |
+|    lshr_ln74_6_fu_1104_p2                                          |     |        | lshr_ln74_6    | lshr   | auto_pipe | 0       |
+|    add_ln74_6_fu_821_p2                                            |     |        | add_ln74_6     | add    | fabric    | 0       |
+|    lshr_ln74_7_fu_1113_p2                                          |     |        | lshr_ln74_7    | lshr   | auto_pipe | 0       |
+|    add_ln74_7_fu_846_p2                                            |     |        | add_ln74_7     | add    | fabric    | 0       |
+|    lshr_ln74_8_fu_1122_p2                                          |     |        | lshr_ln74_8    | lshr   | auto_pipe | 0       |
+|    add_ln74_8_fu_871_p2                                            |     |        | add_ln74_8     | add    | fabric    | 0       |
+|    lshr_ln74_9_fu_1131_p2                                          |     |        | lshr_ln74_9    | lshr   | auto_pipe | 0       |
+|    add_ln74_9_fu_909_p2                                            |     |        | add_ln74_9     | add    | fabric    | 0       |
+|    lshr_ln74_10_fu_1140_p2                                         |     |        | lshr_ln74_10   | lshr   | auto_pipe | 0       |
+|    add_ln74_10_fu_943_p2                                           |     |        | add_ln74_10    | add    | fabric    | 0       |
+|    lshr_ln74_11_fu_1149_p2                                         |     |        | lshr_ln74_11   | lshr   | auto_pipe | 0       |
+|    add_ln74_11_fu_977_p2                                           |     |        | add_ln74_11    | add    | fabric    | 0       |
+|    lshr_ln74_12_fu_1158_p2                                         |     |        | lshr_ln74_12   | lshr   | auto_pipe | 0       |
+|    add_ln74_12_fu_1011_p2                                          |     |        | add_ln74_12    | add    | fabric    | 0       |
+|    lshr_ln74_13_fu_1167_p2                                         |     |        | lshr_ln74_13   | lshr   | auto_pipe | 0       |
+|    add_ln74_13_fu_1045_p2                                          |     |        | add_ln74_13    | add    | fabric    | 0       |
+|    lshr_ln74_14_fu_1176_p2                                         |     |        | lshr_ln74_14   | lshr   | auto_pipe | 0       |
+|    add_ln74_14_fu_1070_p2                                          |     |        | add_ln74_14    | add    | fabric    | 0       |
+|    lshr_ln74_15_fu_1185_p2                                         |     |        | lshr_ln74_15   | lshr   | auto_pipe | 0       |
+|  + gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19 | 0   |        |                |        |           |         |
+|    icmp_ln141_fu_171_p2                                            |     |        | icmp_ln141     | seteq  | auto      | 0       |
+|    add_ln141_1_fu_177_p2                                           |     |        | add_ln141_1    | add    | fabric    | 0       |
+|    add_ln141_fu_194_p2                                             |     |        | add_ln141      | add    | fabric    | 0       |
+|    icmp_ln143_fu_200_p2                                            |     |        | icmp_ln143     | seteq  | auto      | 0       |
+|    select_ln141_fu_206_p3                                          |     |        | select_ln141   | select | auto_sel  | 0       |
+|    select_ln141_1_fu_214_p3                                        |     |        | select_ln141_1 | select | auto_sel  | 0       |
+|    first_iter_4_fu_226_p2                                          |     |        | first_iter_4   | seteq  | auto      | 0       |
+|    add_ln146_fu_297_p2                                             |     |        | add_ln146      | add    | fabric    | 0       |
+|    add_ln143_fu_308_p2                                             |     |        | add_ln143      | add    | fabric    | 0       |
+|    icmp_ln143_1_fu_314_p2                                          |     |        | icmp_ln143_1   | seteq  | auto      | 0       |
+|  + gemm_tile_pingpong_Pipeline_VITIS_LOOP_85_10_VITIS_LOOP_87_11   | 0   |        |                |        |           |         |
+|    icmp_ln85_fu_654_p2                                             |     |        | icmp_ln85      | seteq  | auto      | 0       |
+|    add_ln85_1_fu_660_p2                                            |     |        | add_ln85_1     | add    | fabric    | 0       |
+|    add_ln85_fu_677_p2                                              |     |        | add_ln85       | add    | fabric    | 0       |
+|    icmp_ln87_fu_683_p2                                             |     |        | icmp_ln87      | seteq  | auto      | 0       |
+|    select_ln85_fu_689_p3                                           |     |        | select_ln85    | select | auto_sel  | 0       |
+|    select_ln85_1_fu_697_p3                                         |     |        | select_ln85_1  | select | auto_sel  | 0       |
+|    lshr_ln90_fu_839_p2                                             |     |        | lshr_ln90      | lshr   | auto_pipe | 0       |
+|    add_ln87_fu_777_p2                                              |     |        | add_ln87       | add    | fabric    | 0       |
+|  + gemm_tile_pingpong_Pipeline_VITIS_LOOP_97_12_VITIS_LOOP_99_13   | 16  |        |                |        |           |         |
+|    icmp_ln97_fu_813_p2                                             |     |        | icmp_ln97      | seteq  | auto      | 0       |
+|    add_ln97_1_fu_819_p2                                            |     |        | add_ln97_1     | add    | fabric    | 0       |
+|    add_ln97_fu_831_p2                                              |     |        | add_ln97       | add    | fabric    | 0       |
+|    icmp_ln99_fu_837_p2                                             |     |        | icmp_ln99      | seteq  | auto      | 0       |
+|    select_ln97_fu_843_p3                                           |     |        | select_ln97    | select | auto_sel  | 0       |
+|    select_ln97_1_fu_851_p3                                         |     |        | select_ln97_1  | select | auto_sel  | 0       |
+|    add_ln131_16_fu_886_p2                                          |     |        | add_ln131_16   | add    | fabric    | 0       |
+|    select_ln121_fu_1062_p3                                         |     |        | select_ln121   | select | auto_sel  | 0       |
+|    select_ln122_fu_960_p3                                          |     |        | select_ln122   | select | auto_sel  | 0       |
+|    select_ln121_1_fu_971_p3                                        |     |        | select_ln121_1 | select | auto_sel  | 0       |
+|    select_ln122_1_fu_1069_p3                                       |     |        | select_ln122_1 | select | auto_sel  | 0       |
+|    select_ln121_2_fu_982_p3                                        |     |        | select_ln121_2 | select | auto_sel  | 0       |
+|    select_ln122_2_fu_1076_p3                                       |     |        | select_ln122_2 | select | auto_sel  | 0       |
+|    select_ln121_3_fu_993_p3                                        |     |        | select_ln121_3 | select | auto_sel  | 0       |
+|    select_ln122_3_fu_1083_p3                                       |     |        | select_ln122_3 | select | auto_sel  | 0       |
+|    select_ln121_4_fu_1004_p3                                       |     |        | select_ln121_4 | select | auto_sel  | 0       |
+|    select_ln122_4_fu_1090_p3                                       |     |        | select_ln122_4 | select | auto_sel  | 0       |
+|    select_ln121_5_fu_1015_p3                                       |     |        | select_ln121_5 | select | auto_sel  | 0       |
+|    select_ln122_5_fu_1097_p3                                       |     |        | select_ln122_5 | select | auto_sel  | 0       |
+|    select_ln121_6_fu_1026_p3                                       |     |        | select_ln121_6 | select | auto_sel  | 0       |
+|    select_ln122_6_fu_1037_p3                                       |     |        | select_ln122_6 | select | auto_sel  | 0       |
+|    select_ln121_7_fu_1048_p3                                       |     |        | select_ln121_7 | select | auto_sel  | 0       |
+|    select_ln122_7_fu_917_p3                                        |     |        | select_ln122_7 | select | auto_sel  | 0       |
+|    mac_muladd_16s_16s_32ns_32_4_1_U86                              | 1   |        | mul_ln131      | mul    | dsp_slice | 3       |
+|    mul_16s_16s_32_1_1_U79                                          | 1   |        | mul_ln131_1    | mul    | auto      | 0       |
+|    mul_16s_16s_32_1_1_U80                                          | 1   |        | mul_ln131_2    | mul    | auto      | 0       |
+|    mul_16s_16s_32_1_1_U81                                          | 1   |        | mul_ln131_3    | mul    | auto      | 0       |
+|    mul_16s_16s_32_1_1_U82                                          | 1   |        | mul_ln131_4    | mul    | auto      | 0       |
+|    mac_muladd_16s_16s_32ns_32_4_1_U87                              | 1   |        | mul_ln131_5    | mul    | dsp_slice | 3       |
+|    mul_16s_16s_32_1_1_U83                                          | 1   |        | mul_ln131_6    | mul    | auto      | 0       |
+|    mul_16s_16s_32_1_1_U84                                          | 1   |        | mul_ln131_7    | mul    | auto      | 0       |
+|    mac_muladd_16s_16s_32s_32_4_1_U88                               | 1   |        | mul_ln131_8    | mul    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U89                               | 1   |        | mul_ln131_9    | mul    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U90                               | 1   |        | mul_ln131_10   | mul    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U91                               | 1   |        | mul_ln131_11   | mul    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U92                               | 1   |        | mul_ln131_12   | mul    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U93                               | 1   |        | mul_ln131_13   | mul    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U85                               | 1   |        | mul_ln131_14   | mul    | dsp_slice | 3       |
+|    mul_16s_16s_32_1_1_U78                                          | 1   |        | mul_ln131_15   | mul    | auto      | 0       |
+|    mac_muladd_16s_16s_32ns_32_4_1_U86                              | 1   |        | add_ln131      | add    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U90                               | 1   |        | add_ln131_1    | add    | dsp_slice | 3       |
+|    add_ln131_2_fu_1185_p2                                          |     |        | add_ln131_2    | add    | fabric    | 0       |
+|    mac_muladd_16s_16s_32s_32_4_1_U91                               | 1   |        | add_ln131_3    | add    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U88                               | 1   |        | add_ln131_4    | add    | dsp_slice | 3       |
+|    add_ln131_5_fu_1189_p2                                          |     |        | add_ln131_5    | add    | fabric    | 0       |
+|    mac_muladd_16s_16s_32s_32_4_1_U93                               | 1   |        | add_ln131_7    | add    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U89                               | 1   |        | add_ln131_8    | add    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U92                               | 1   |        | add_ln131_10   | add    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32s_32_4_1_U85                               | 1   |        | add_ln131_11   | add    | dsp_slice | 3       |
+|    mac_muladd_16s_16s_32ns_32_4_1_U87                              | 1   |        | add_ln131_12   | add    | dsp_slice | 3       |
+|    add_ln131_13_fu_1197_p2                                         |     |        | add_ln131_13   | add    | fabric    | 0       |
+|    add_ln99_fu_892_p2                                              |     |        | add_ln99       | add    | fabric    | 0       |
++--------------------------------------------------------------------+-----+--------+----------------+--------+-----------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++----------------------+--------------+-----------+------+------+--------+-----------+------+---------+------------------+
+| Name                 | Usage        | Type      | BRAM | URAM | Pragma | Variable  | Impl | Latency | Bitwidth, Depth, |
+|                      |              |           |      |      |        |           |      |         | Banks            |
++----------------------+--------------+-----------+------+------+--------+-----------+------+---------+------------------+
+| + gemm_tile_pingpong |              |           | 6    | 0    |        |           |      |         |                  |
+|   control_s_axi_U    | interface    | s_axilite |      |      |        |           |      |         |                  |
+|   control_r_s_axi_U  | interface    | s_axilite |      |      |        |           |      |         |                  |
+|   gmem_m_axi_U       | interface    | m_axi     | 4    |      |        |           |      |         |                  |
+|   A_buf_U            | ram_1p array |           |      |      |        | A_buf     | auto | 1       | 16, 16, 1        |
+|   A_buf_1_U          | ram_1p array |           |      |      |        | A_buf_1   | auto | 1       | 16, 16, 1        |
+|   A_buf_2_U          | ram_1p array |           |      |      |        | A_buf_2   | auto | 1       | 16, 16, 1        |
+|   A_buf_3_U          | ram_1p array |           |      |      |        | A_buf_3   | auto | 1       | 16, 16, 1        |
+|   A_buf_4_U          | ram_1p array |           |      |      |        | A_buf_4   | auto | 1       | 16, 16, 1        |
+|   A_buf_5_U          | ram_1p array |           |      |      |        | A_buf_5   | auto | 1       | 16, 16, 1        |
+|   A_buf_6_U          | ram_1p array |           |      |      |        | A_buf_6   | auto | 1       | 16, 16, 1        |
+|   A_buf_7_U          | ram_1p array |           |      |      |        | A_buf_7   | auto | 1       | 16, 16, 1        |
+|   A_buf_8_U          | ram_1p array |           |      |      |        | A_buf_8   | auto | 1       | 16, 16, 1        |
+|   A_buf_9_U          | ram_1p array |           |      |      |        | A_buf_9   | auto | 1       | 16, 16, 1        |
+|   A_buf_10_U         | ram_1p array |           |      |      |        | A_buf_10  | auto | 1       | 16, 16, 1        |
+|   A_buf_11_U         | ram_1p array |           |      |      |        | A_buf_11  | auto | 1       | 16, 16, 1        |
+|   A_buf_12_U         | ram_1p array |           |      |      |        | A_buf_12  | auto | 1       | 16, 16, 1        |
+|   A_buf_13_U         | ram_1p array |           |      |      |        | A_buf_13  | auto | 1       | 16, 16, 1        |
+|   A_buf_14_U         | ram_1p array |           |      |      |        | A_buf_14  | auto | 1       | 16, 16, 1        |
+|   A_buf_15_U         | ram_1p array |           |      |      |        | A_buf_15  | auto | 1       | 16, 16, 1        |
+|   B_buf0_U           | ram_1p array |           |      |      |        | B_buf0    | auto | 1       | 16, 16, 1        |
+|   B_buf0_1_U         | ram_1p array |           |      |      |        | B_buf0_1  | auto | 1       | 16, 16, 1        |
+|   B_buf0_2_U         | ram_1p array |           |      |      |        | B_buf0_2  | auto | 1       | 16, 16, 1        |
+|   B_buf0_3_U         | ram_1p array |           |      |      |        | B_buf0_3  | auto | 1       | 16, 16, 1        |
+|   B_buf0_4_U         | ram_1p array |           |      |      |        | B_buf0_4  | auto | 1       | 16, 16, 1        |
+|   B_buf0_5_U         | ram_1p array |           |      |      |        | B_buf0_5  | auto | 1       | 16, 16, 1        |
+|   B_buf0_6_U         | ram_1p array |           |      |      |        | B_buf0_6  | auto | 1       | 16, 16, 1        |
+|   B_buf0_7_U         | ram_1p array |           |      |      |        | B_buf0_7  | auto | 1       | 16, 16, 1        |
+|   B_buf0_8_U         | ram_1p array |           |      |      |        | B_buf0_8  | auto | 1       | 16, 16, 1        |
+|   B_buf0_9_U         | ram_1p array |           |      |      |        | B_buf0_9  | auto | 1       | 16, 16, 1        |
+|   B_buf0_10_U        | ram_1p array |           |      |      |        | B_buf0_10 | auto | 1       | 16, 16, 1        |
+|   B_buf0_11_U        | ram_1p array |           |      |      |        | B_buf0_11 | auto | 1       | 16, 16, 1        |
+|   B_buf0_12_U        | ram_1p array |           |      |      |        | B_buf0_12 | auto | 1       | 16, 16, 1        |
+|   B_buf0_13_U        | ram_1p array |           |      |      |        | B_buf0_13 | auto | 1       | 16, 16, 1        |
+|   B_buf0_14_U        | ram_1p array |           |      |      |        | B_buf0_14 | auto | 1       | 16, 16, 1        |
+|   B_buf0_15_U        | ram_1p array |           |      |      |        | B_buf0_15 | auto | 1       | 16, 16, 1        |
+|   B_buf1_U           | ram_1p array |           |      |      |        | B_buf1    | auto | 1       | 16, 16, 1        |
+|   B_buf1_1_U         | ram_1p array |           |      |      |        | B_buf1_1  | auto | 1       | 16, 16, 1        |
+|   B_buf1_2_U         | ram_1p array |           |      |      |        | B_buf1_2  | auto | 1       | 16, 16, 1        |
+|   B_buf1_3_U         | ram_1p array |           |      |      |        | B_buf1_3  | auto | 1       | 16, 16, 1        |
+|   B_buf1_4_U         | ram_1p array |           |      |      |        | B_buf1_4  | auto | 1       | 16, 16, 1        |
+|   B_buf1_5_U         | ram_1p array |           |      |      |        | B_buf1_5  | auto | 1       | 16, 16, 1        |
+|   B_buf1_6_U         | ram_1p array |           |      |      |        | B_buf1_6  | auto | 1       | 16, 16, 1        |
+|   B_buf1_7_U         | ram_1p array |           |      |      |        | B_buf1_7  | auto | 1       | 16, 16, 1        |
+|   B_buf1_8_U         | ram_1p array |           |      |      |        | B_buf1_8  | auto | 1       | 16, 16, 1        |
+|   B_buf1_9_U         | ram_1p array |           |      |      |        | B_buf1_9  | auto | 1       | 16, 16, 1        |
+|   B_buf1_10_U        | ram_1p array |           |      |      |        | B_buf1_10 | auto | 1       | 16, 16, 1        |
+|   B_buf1_11_U        | ram_1p array |           |      |      |        | B_buf1_11 | auto | 1       | 16, 16, 1        |
+|   B_buf1_12_U        | ram_1p array |           |      |      |        | B_buf1_12 | auto | 1       | 16, 16, 1        |
+|   B_buf1_13_U        | ram_1p array |           |      |      |        | B_buf1_13 | auto | 1       | 16, 16, 1        |
+|   B_buf1_14_U        | ram_1p array |           |      |      |        | B_buf1_14 | auto | 1       | 16, 16, 1        |
+|   B_buf1_15_U        | ram_1p array |           |      |      |        | B_buf1_15 | auto | 1       | 16, 16, 1        |
+|   C_buf_U            | ram_2p array |           | 2    |      |        | C_buf     | auto | 1       | 32, 256, 1       |
++----------------------+--------------+-----------+------+------+--------+-----------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Ignored Pragmas
++--------------+----------+----------------------------------------------------------------+----------------------------+
+| Type         | Options  | Location                                                       | Messages                   |
++--------------+----------+----------------------------------------------------------------+----------------------------+
+| variable     | =        | src/tile_pingpong.cpp:34 in gemm_tile_pingpong                 | unknown HLS pragma ignored |
+| variable     | =        | src/tile_pingpong.cpp:35 in gemm_tile_pingpong                 | unknown HLS pragma ignored |
+| variable     | =        | src/tile_pingpong.cpp:36 in gemm_tile_pingpong                 | unknown HLS pragma ignored |
+| variable     | =        | src/tile_pingpong.cpp:37 in gemm_tile_pingpong                 | unknown HLS pragma ignored |
+| band_storage | variable | src/tile_without_pingpong.cpp:32 in gemm_tile_without_pingpong | unknown HLS pragma ignored |
+| band_storage | variable | src/tile_without_pingpong.cpp:33 in gemm_tile_without_pingpong | unknown HLS pragma ignored |
+| band_storage | variable | src/tile_without_pingpong.cpp:34 in gemm_tile_without_pingpong | unknown HLS pragma ignored |
++--------------+----------+----------------------------------------------------------------+----------------------------+
+
+* Valid Pragma Syntax
++-----------------+---------------------------------------+------------------------------------------------------------------------+
+| Type            | Options                               | Location                                                               |
++-----------------+---------------------------------------+------------------------------------------------------------------------+
+| inline          | off                                   | src/baseline.cpp:20 in gemm_baseline                                   |
+| interface       | m_axi port=A offset=slave bundle=gmem | src/tile_pingpong.cpp:20 in gemm_tile_pingpong, A                      |
+| interface       | m_axi port=B offset=slave bundle=gmem | src/tile_pingpong.cpp:21 in gemm_tile_pingpong, B                      |
+| interface       | m_axi port=C offset=slave bundle=gmem | src/tile_pingpong.cpp:22 in gemm_tile_pingpong, C                      |
+| interface       | s_axilite port=return bundle=control  | src/tile_pingpong.cpp:23 in gemm_tile_pingpong, return                 |
+| array_partition | variable=A_buf complete dim=2         | src/tile_pingpong.cpp:30 in gemm_tile_pingpong, A_buf                  |
+| array_partition | variable=B_buf0 complete dim=1        | src/tile_pingpong.cpp:31 in gemm_tile_pingpong, B_buf0                 |
+| array_partition | variable=B_buf1 complete dim=1        | src/tile_pingpong.cpp:32 in gemm_tile_pingpong, B_buf1                 |
+| pipeline        |                                       | src/tile_pingpong.cpp:49 in gemm_tile_pingpong                         |
+| pipeline        | II = 1                                | src/tile_pingpong.cpp:62 in gemm_tile_pingpong                         |
+| pipeline        | II = 1                                | src/tile_pingpong.cpp:71 in gemm_tile_pingpong                         |
+| pipeline        | II = 1                                | src/tile_pingpong.cpp:89 in gemm_tile_pingpong                         |
+| pipeline        | II=1                                  | src/tile_pingpong.cpp:101 in gemm_tile_pingpong                        |
+| array_partition | variable=sum0 complete                | src/tile_pingpong.cpp:105 in gemm_tile_pingpong, sum0                  |
+| array_partition | variable=sum1 complete                | src/tile_pingpong.cpp:106 in gemm_tile_pingpong, sum1                  |
+| unroll          |                                       | src/tile_pingpong.cpp:110 in gemm_tile_pingpong                        |
+| loop_flatten    | off                                   | src/tile_pingpong.cpp:117 in gemm_tile_pingpong                        |
+| unroll          |                                       | src/tile_pingpong.cpp:120 in gemm_tile_pingpong                        |
+| unroll          |                                       | src/tile_pingpong.cpp:130 in gemm_tile_pingpong                        |
+| pipeline        |                                       | src/tile_pingpong.cpp:145 in gemm_tile_pingpong                        |
+| interface       | m_axi port=A offset=slave bundle=gmem | src/tile_without_pingpong.cpp:20 in gemm_tile_without_pingpong, A      |
+| interface       | m_axi port=B offset=slave bundle=gmem | src/tile_without_pingpong.cpp:21 in gemm_tile_without_pingpong, B      |
+| interface       | m_axi port=C offset=slave bundle=gmem | src/tile_without_pingpong.cpp:22 in gemm_tile_without_pingpong, C      |
+| interface       | s_axilite port=return bundle=control  | src/tile_without_pingpong.cpp:23 in gemm_tile_without_pingpong, return |
+| array_partition | variable=A_buf complete dim=2         | src/tile_without_pingpong.cpp:29 in gemm_tile_without_pingpong, A_buf  |
+| array_partition | variable=B_buf complete dim=1         | src/tile_without_pingpong.cpp:30 in gemm_tile_without_pingpong, B_buf  |
+| pipeline        |                                       | src/tile_without_pingpong.cpp:46 in gemm_tile_without_pingpong         |
+| pipeline        | II = 1                                | src/tile_without_pingpong.cpp:57 in gemm_tile_without_pingpong         |
+| pipeline        | II = 1                                | src/tile_without_pingpong.cpp:68 in gemm_tile_without_pingpong         |
+| pipeline        | II=1                                  | src/tile_without_pingpong.cpp:79 in gemm_tile_without_pingpong         |
+| array_partition | variable=sum0 complete                | src/tile_without_pingpong.cpp:83 in gemm_tile_without_pingpong, sum0   |
+| array_partition | variable=sum1 complete                | src/tile_without_pingpong.cpp:84 in gemm_tile_without_pingpong, sum1   |
+| unroll          |                                       | src/tile_without_pingpong.cpp:88 in gemm_tile_without_pingpong         |
+| loop_flatten    | off                                   | src/tile_without_pingpong.cpp:95 in gemm_tile_without_pingpong         |
+| unroll          |                                       | src/tile_without_pingpong.cpp:98 in gemm_tile_without_pingpong         |
+| unroll          |                                       | src/tile_without_pingpong.cpp:108 in gemm_tile_without_pingpong        |
+| pipeline        |                                       | src/tile_without_pingpong.cpp:121 in gemm_tile_without_pingpong        |
++-----------------+---------------------------------------+------------------------------------------------------------------------+
+
+

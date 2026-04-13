@@ -1,0 +1,27 @@
+set SynModuleInfo {
+  {SRCNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_45_3_VITIS_LOOP_47_4 MODELNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_45_3_VITIS_LOOP_47_4 RTLNAME gemm_tile_pingpong_gemm_tile_pingpong_Pipeline_VITIS_LOOP_45_3_VITIS_LOOP_47_4
+    SUBMODULES {
+      {MODELNAME gemm_tile_pingpong_flow_control_loop_pipe_sequential_init RTLNAME gemm_tile_pingpong_flow_control_loop_pipe_sequential_init BINDTYPE interface TYPE internal_upc_flow_control INSTNAME gemm_tile_pingpong_flow_control_loop_pipe_sequential_init_U}
+    }
+  }
+  {SRCNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_58_5_VITIS_LOOP_60_6 MODELNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_58_5_VITIS_LOOP_60_6 RTLNAME gemm_tile_pingpong_gemm_tile_pingpong_Pipeline_VITIS_LOOP_58_5_VITIS_LOOP_60_6}
+  {SRCNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_69_8 MODELNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_69_8 RTLNAME gemm_tile_pingpong_gemm_tile_pingpong_Pipeline_VITIS_LOOP_69_8}
+  {SRCNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_85_10_VITIS_LOOP_87_11 MODELNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_85_10_VITIS_LOOP_87_11 RTLNAME gemm_tile_pingpong_gemm_tile_pingpong_Pipeline_VITIS_LOOP_85_10_VITIS_LOOP_87_11}
+  {SRCNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_97_12_VITIS_LOOP_99_13 MODELNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_97_12_VITIS_LOOP_99_13 RTLNAME gemm_tile_pingpong_gemm_tile_pingpong_Pipeline_VITIS_LOOP_97_12_VITIS_LOOP_99_13
+    SUBMODULES {
+      {MODELNAME gemm_tile_pingpong_mul_16s_16s_32_1_1 RTLNAME gemm_tile_pingpong_mul_16s_16s_32_1_1 BINDTYPE op TYPE mul IMPL auto LATENCY 0 ALLOW_PRAGMA 1}
+      {MODELNAME gemm_tile_pingpong_mac_muladd_16s_16s_32s_32_4_1 RTLNAME gemm_tile_pingpong_mac_muladd_16s_16s_32s_32_4_1 BINDTYPE op TYPE all IMPL dsp_slice LATENCY 3}
+      {MODELNAME gemm_tile_pingpong_mac_muladd_16s_16s_32ns_32_4_1 RTLNAME gemm_tile_pingpong_mac_muladd_16s_16s_32ns_32_4_1 BINDTYPE op TYPE all IMPL dsp_slice LATENCY 3}
+    }
+  }
+  {SRCNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19 MODELNAME gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19 RTLNAME gemm_tile_pingpong_gemm_tile_pingpong_Pipeline_VITIS_LOOP_141_18_VITIS_LOOP_143_19}
+  {SRCNAME gemm_tile_pingpong MODELNAME gemm_tile_pingpong RTLNAME gemm_tile_pingpong IS_TOP 1
+    SUBMODULES {
+      {MODELNAME gemm_tile_pingpong_A_buf_RAM_AUTO_1R1W RTLNAME gemm_tile_pingpong_A_buf_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
+      {MODELNAME gemm_tile_pingpong_C_buf_RAM_AUTO_1R1W RTLNAME gemm_tile_pingpong_C_buf_RAM_AUTO_1R1W BINDTYPE storage TYPE ram IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
+      {MODELNAME gemm_tile_pingpong_gmem_m_axi RTLNAME gemm_tile_pingpong_gmem_m_axi BINDTYPE interface TYPE adapter IMPL m_axi}
+      {MODELNAME gemm_tile_pingpong_control_s_axi RTLNAME gemm_tile_pingpong_control_s_axi BINDTYPE interface TYPE interface_s_axilite}
+      {MODELNAME gemm_tile_pingpong_control_r_s_axi RTLNAME gemm_tile_pingpong_control_r_s_axi BINDTYPE interface TYPE interface_s_axilite}
+    }
+  }
+}

@@ -1,0 +1,105 @@
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:2256:5: warning: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_676_1: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:2256:5: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:2270:5: warning: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_690_1: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:2270:5: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:2284:5: warning: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_704_1: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:2284:5: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:3918:7: warning: Added loop label VITIS_LOOP_1248_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^~~
+      VITIS_LOOP_1248_1: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:3918:7: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5733:2: warning: Added loop label VITIS_LOOP_38_1:   [xilinx-label-all-loops]
+ for (int ii = 0; ii < 64; ii += 16)
+ ^~~
+ VITIS_LOOP_38_1: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5733:2: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5735:9: warning: Added loop label VITIS_LOOP_40_2:   [xilinx-label-all-loops]
+        for (int jj = 0; jj < 64; jj += 16)
+        ^~~
+        VITIS_LOOP_40_2: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5735:9: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5737:13: warning: Added loop label VITIS_LOOP_42_3:   [xilinx-label-all-loops]
+            for (int i = 0; i < 16; i++)
+            ^~~
+            VITIS_LOOP_42_3: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5737:13: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5739:17: warning: Added loop label VITIS_LOOP_44_4:   [xilinx-label-all-loops]
+                for (int j = 0; j < 16; j++)
+                ^~~
+                VITIS_LOOP_44_4: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5739:17: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5748:13: warning: Added loop label VITIS_LOOP_53_5:   [xilinx-label-all-loops]
+            for (int kk = 0; kk < 64; kk += 16)
+            ^~~
+            VITIS_LOOP_53_5: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5748:13: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5750:17: warning: Added loop label VITIS_LOOP_55_6:   [xilinx-label-all-loops]
+                for (int i = 0; i < 16; i++)
+                ^~~
+                VITIS_LOOP_55_6: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5750:17: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5753:2: warning: Added loop label VITIS_LOOP_58_7:   [xilinx-label-all-loops]
+ for (int k = 0; k < 16; k++)
+ ^~~
+ VITIS_LOOP_58_7: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5753:2: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5759:17: warning: Added loop label VITIS_LOOP_64_8:   [xilinx-label-all-loops]
+                for (int k = 0; k < 16; k++)
+                ^~~
+                VITIS_LOOP_64_8: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5759:17: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5761:21: warning: Added loop label VITIS_LOOP_66_9:   [xilinx-label-all-loops]
+                    for (int j = 0; j < 16; j++)
+                    ^~~
+                    VITIS_LOOP_66_9: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5761:21: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5770:17: warning: Added loop label VITIS_LOOP_75_10:   [xilinx-label-all-loops]
+                for (int i = 0; i < 16; i++)
+                ^~~
+                VITIS_LOOP_75_10: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5770:17: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5772:21: warning: Added loop label VITIS_LOOP_77_11:   [xilinx-label-all-loops]
+                    for (int jj_col = 0; jj_col < 16; jj_col += 1)
+                    ^~~
+                    VITIS_LOOP_77_11: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5772:21: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5781:2: warning: Added loop label VITIS_LOOP_86_12:   [xilinx-label-all-loops]
+ for (int p = 0; p < 1; p++)
+ ^~~
+ VITIS_LOOP_86_12: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5781:2: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5788:25: warning: Added loop label VITIS_LOOP_93_13:   [xilinx-label-all-loops]
+                        for (int k = 0; k < 16; k += 2)
+                        ^~~
+                        VITIS_LOOP_93_13: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5788:25: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5791:2: warning: Added loop label VITIS_LOOP_96_14:   [xilinx-label-all-loops]
+ for (int p = 0; p < 1; p++)
+ ^~~
+ VITIS_LOOP_96_14: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5791:2: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5801:25: warning: Added loop label VITIS_LOOP_106_15:   [xilinx-label-all-loops]
+                        for (int p = 0; p < 1; p++)
+                        ^~~
+                        VITIS_LOOP_106_15: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5801:25: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5812:13: warning: Added loop label VITIS_LOOP_117_16:   [xilinx-label-all-loops]
+            for (int i = 0; i < 16; i++)
+            ^~~
+            VITIS_LOOP_117_16: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5812:13: note: FIX-IT applied suggested code changes
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5814:17: warning: Added loop label VITIS_LOOP_119_17:   [xilinx-label-all-loops]
+                for (int j = 0; j < 16; j++)
+                ^~~
+                VITIS_LOOP_119_17: 
+E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_without_pingpong.pp.0.cpp:5814:17: note: FIX-IT applied suggested code changes

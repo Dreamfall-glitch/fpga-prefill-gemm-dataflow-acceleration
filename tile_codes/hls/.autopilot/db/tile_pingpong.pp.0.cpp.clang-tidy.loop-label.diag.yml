@@ -1,0 +1,211 @@
+---
+MainSourceFile:  'E:/thesis/codes/tile_codes/tile_codes/hls/.autopilot/db/tile_pingpong.pp.0.cpp'
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_676_1:  '
+    FileOffset:      676
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          279860
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_676_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_690_1:  '
+    FileOffset:      690
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          280326
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_690_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_704_1:  '
+    FileOffset:      704
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          280793
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_704_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_1248_1:  '
+    FileOffset:      1248
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_fixed_base.h'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          564151
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_1248_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_41_1:  '
+    FileOffset:      41
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          932829
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_41_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_43_2:  '
+    FileOffset:      43
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          932879
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_43_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_45_3:  '
+    FileOffset:      45
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          932937
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_45_3: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_47_4:  '
+    FileOffset:      47
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          932996
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_47_4: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_58_5:  '
+    FileOffset:      58
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          933161
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_58_5: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_60_6:  '
+    FileOffset:      60
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          933220
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_60_6: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_67_7:  '
+    FileOffset:      67
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          933374
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_67_7: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_69_8:  '
+    FileOffset:      69
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          933440
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_69_8: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_72_9:  '
+    FileOffset:      72
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          933516
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_72_9: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_85_10:  '
+    FileOffset:      85
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          933877
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_85_10: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_87_11:  '
+    FileOffset:      87
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          933952
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_87_11: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_97_12:  '
+    FileOffset:      97
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          934160
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_97_12: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_99_13:  '
+    FileOffset:      99
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          934227
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_99_13: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_108_14:  '
+    FileOffset:      108
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          934482
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_108_14: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_115_15:  '
+    FileOffset:      115
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          934661
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_115_15: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_118_16:  '
+    FileOffset:      118
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          934749
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_118_16: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_128_17:  '
+    FileOffset:      128
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          935040
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_128_17: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_141_18:  '
+    FileOffset:      141
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          935293
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_141_18: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_143_19:  '
+    FileOffset:      143
+    FilePath:        'E:\thesis\codes\tile_codes\src\tile_pingpong.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\tile_pingpong.pp.0.cpp'
+        Offset:          935352
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_143_19: '
+...

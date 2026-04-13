@@ -1,0 +1,53 @@
+[
+  {
+    "directory": "E:\\thesis\\codes\\tile_codes",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2024.2\\common\\technology\\autopilot",
+      "-fhlstoplevel=gemm_tile_pingpong",
+      "-c",
+      "E:\\thesis\\codes\\tile_codes\\src\\baseline.cpp"
+    ],
+    "file": "E:\\thesis\\codes\\tile_codes\\src\\baseline.cpp"
+  },
+  {
+    "directory": "E:\\thesis\\codes\\tile_codes",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2024.2\\common\\technology\\autopilot",
+      "-fhlstoplevel=gemm_tile_pingpong",
+      "-c",
+      "E:\\thesis\\codes\\tile_codes\\src\\tile_pingpong.cpp"
+    ],
+    "file": "E:\\thesis\\codes\\tile_codes\\src\\tile_pingpong.cpp"
+  },
+  {
+    "directory": "E:\\thesis\\codes\\tile_codes",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\Vitis\\2024.2\\common\\technology\\autopilot",
+      "-fhlstoplevel=gemm_tile_pingpong",
+      "-c",
+      "E:\\thesis\\codes\\tile_codes\\src\\tile_without_pingpong.cpp"
+    ],
+    "file": "E:\\thesis\\codes\\tile_codes\\src\\tile_without_pingpong.cpp"
+  },
+  {
+    "directory": "E:\\thesis\\codes\\tile_codes",
+    "arguments": [
+      "C:\\Xilinx\\Vitis\\2024.2\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Xilinx\\Vitis\\2024.2\\include",
+      "-c",
+      "E:\\thesis\\codes\\tile_codes\\testbench\\tile_pingpong_tb.cpp"
+    ],
+    "file": "E:\\thesis\\codes\\tile_codes\\testbench\\tile_pingpong_tb.cpp"
+  }
+]

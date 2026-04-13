@@ -1,0 +1,10 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+   Compiling ../../../../testbench/tile_pingpong_tb.cpp in debug mode
+   Compiling ../../../../src/tile_without_pingpong.cpp in debug mode
+   Compiling ../../../../src/tile_pingpong.cpp in debug mode
+   Compiling ../../../../src/baseline.cpp in debug mode
+   Generating csim.exe
+PASS!
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

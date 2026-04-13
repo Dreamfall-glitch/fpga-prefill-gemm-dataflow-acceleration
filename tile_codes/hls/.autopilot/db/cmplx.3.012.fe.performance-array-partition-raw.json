@@ -1,0 +1,17 @@
+{
+  "0": {
+    "basicblocks": 84,
+    "calls": "",
+    "file": "tile_pingpong.cpp",
+    "fileloc": 13,
+    "instructions": 697,
+    "loads": {
+      "L": 50
+    },
+    "name": "gemm_tile_pingpong",
+    "stores": {
+      "L": 66
+    },
+    "total_instructions": 697
+  }
+}

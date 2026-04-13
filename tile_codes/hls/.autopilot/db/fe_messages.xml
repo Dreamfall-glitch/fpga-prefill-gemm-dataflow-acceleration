@@ -1,0 +1,201 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_INVALID" msg_id="207-5590" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:32:9" msg_body="unknown HLS pragma ignored">
+        <args ClangWarningOption="invalid-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INVALID" msg_id="207-5590" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:33:9" msg_body="unknown HLS pragma ignored">
+        <args ClangWarningOption="invalid-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INVALID" msg_id="207-5590" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:34:9" msg_body="unknown HLS pragma ignored">
+        <args ClangWarningOption="invalid-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:20:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=A offset=slave bundle=gmem" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:21:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=B offset=slave bundle=gmem" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:22:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=C offset=slave bundle=gmem" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:23:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=return bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:29:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=A_buf complete dim=2" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:30:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=B_buf complete dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:32:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="0" ARG_PragmaOptions="variable" ARG_PragmaType="band_storage" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:33:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="0" ARG_PragmaOptions="variable" ARG_PragmaType="band_storage" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:34:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="0" ARG_PragmaOptions="variable" ARG_PragmaType="band_storage" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:46:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:57:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:68:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:79:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:83:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=sum0 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:84:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=sum1 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:88:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:95:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="loop_flatten" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:98:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:108:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_without_pingpong.cpp:121:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_without_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INVALID" msg_id="207-5590" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:34:9" msg_body="unknown HLS pragma ignored">
+        <args ClangWarningOption="invalid-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INVALID" msg_id="207-5590" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:35:9" msg_body="unknown HLS pragma ignored">
+        <args ClangWarningOption="invalid-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INVALID" msg_id="207-5590" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:36:9" msg_body="unknown HLS pragma ignored">
+        <args ClangWarningOption="invalid-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INVALID" msg_id="207-5590" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:37:9" msg_body="unknown HLS pragma ignored">
+        <args ClangWarningOption="invalid-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=gemm_tile_pingpong" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:20:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=A offset=slave bundle=gmem" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:21:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=B offset=slave bundle=gmem" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:22:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="m_axi port=C offset=slave bundle=gmem" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:23:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="s_axilite port=return bundle=control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:30:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=A_buf complete dim=2" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:31:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=B_buf0 complete dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:32:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=B_buf1 complete dim=1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:34:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="0" ARG_PragmaOptions="=" ARG_PragmaType="variable" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:35:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="0" ARG_PragmaOptions="=" ARG_PragmaType="variable" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:36:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="0" ARG_PragmaOptions="=" ARG_PragmaType="variable" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:37:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="0" ARG_PragmaOptions="=" ARG_PragmaType="variable" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:49:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:62:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:71:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:89:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:101:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:105:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=sum0 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:106:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="variable=sum1 complete" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:110:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:117:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="loop_flatten" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:120:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:130:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:145:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_tile_pingpong" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/baseline.cpp:20:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="gemm_baseline" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-275" msg_severity="WARNING" msg_loc="src/tile_pingpong.cpp:115:44" msg_body="In 'VITIS_LOOP_115_15', Pragma conflict happens on 'PIPELINE' and 'FLATTEN' pragmas: Pipeline requires unrolling all sub loops">
+        <args LoopName="VITIS_LOOP_115_15"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:72:19" msg_body="Loop 'VITIS_LOOP_72_9' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_72_9"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:108:21" msg_body="Loop 'VITIS_LOOP_108_14' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_108_14"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:115:44" msg_body="Loop 'VITIS_LOOP_115_15' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_115_15"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:118:21" msg_body="Loop 'VITIS_LOOP_118_16' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_118_16"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:128:44" msg_body="Loop 'VITIS_LOOP_128_17' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="VITIS_LOOP_128_17"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:19:0" msg_body="Unrolling loop 'VITIS_LOOP_72_9' (src/tile_pingpong.cpp:72:19) in function 'gemm_tile_pingpong' completely with a factor of 16">
+        <args Factor="16" LoopLoc="src/tile_pingpong.cpp:72:19" LoopName="VITIS_LOOP_72_9"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:19:0" msg_body="Unrolling loop 'VITIS_LOOP_108_14' (src/tile_pingpong.cpp:108:21) in function 'gemm_tile_pingpong' completely with a factor of 1">
+        <args Factor="1" LoopLoc="src/tile_pingpong.cpp:108:21" LoopName="VITIS_LOOP_108_14"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:19:0" msg_body="Unrolling loop 'VITIS_LOOP_115_15' (src/tile_pingpong.cpp:115:44) in function 'gemm_tile_pingpong' completely with a factor of 8">
+        <args Factor="8" LoopLoc="src/tile_pingpong.cpp:115:44" LoopName="VITIS_LOOP_115_15"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:19:0" msg_body="Unrolling loop 'VITIS_LOOP_118_16' (src/tile_pingpong.cpp:118:21) in function 'gemm_tile_pingpong' completely with a factor of 1">
+        <args Factor="1" LoopLoc="src/tile_pingpong.cpp:118:21" LoopName="VITIS_LOOP_118_16"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:19:0" msg_body="Unrolling loop 'VITIS_LOOP_128_17' (src/tile_pingpong.cpp:128:44) in function 'gemm_tile_pingpong' completely with a factor of 1">
+        <args Factor="1" LoopLoc="src/tile_pingpong.cpp:128:44" LoopName="VITIS_LOOP_128_17"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:25:9" msg_body="Applying array_partition to 'A_buf': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="A_buf"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:26:12" msg_body="Applying array_partition to 'B_buf0': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="B_buf0"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="src/tile_pingpong.cpp:27:12" msg_body="Applying array_partition to 'B_buf1': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="B_buf1"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

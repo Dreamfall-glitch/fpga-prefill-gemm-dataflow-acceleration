@@ -1,0 +1,67 @@
+---
+MainSourceFile:  'E:/thesis/codes/tile_codes/tile_codes/hls/.autopilot/db/baseline.pp.0.cpp'
+Diagnostics:     
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_676_1:  '
+    FileOffset:      676
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\baseline.pp.0.cpp'
+        Offset:          279850
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_676_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_690_1:  '
+    FileOffset:      690
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\baseline.pp.0.cpp'
+        Offset:          280316
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_690_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_704_1:  '
+    FileOffset:      704
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_int_ref.h'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\baseline.pp.0.cpp'
+        Offset:          280783
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_704_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_1248_1:  '
+    FileOffset:      1248
+    FilePath:        'C:\Xilinx\Vitis\2024.2\common\technology\autopilot\etc\ap_fixed_base.h'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\baseline.pp.0.cpp'
+        Offset:          564141
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_1248_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_22_1:  '
+    FileOffset:      22
+    FilePath:        'E:\thesis\codes\tile_codes\src\baseline.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\baseline.pp.0.cpp'
+        Offset:          931972
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_22_1: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_24_2:  '
+    FileOffset:      24
+    FilePath:        'E:\thesis\codes\tile_codes\src\baseline.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\baseline.pp.0.cpp'
+        Offset:          932015
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_24_2: '
+  - DiagnosticName:  xilinx-label-all-loops
+    Message:         'Added loop label VITIS_LOOP_28_3:  '
+    FileOffset:      28
+    FilePath:        'E:\thesis\codes\tile_codes\src\baseline.cpp'
+    Replacements:    
+      - FilePath:        'E:\thesis\codes\tile_codes\tile_codes\hls\.autopilot\db\baseline.pp.0.cpp'
+        Offset:          932094
+        Length:          0
+        ReplacementText: 'VITIS_LOOP_28_3: '
+...
